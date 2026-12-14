@@ -1,0 +1,16 @@
+[
+  {
+    "index_rate": 0.0,
+    "seconds": 14.98,
+    "sample_rate": 40000,
+    "finite": true,
+    "peak": 0.79052734375
+  },
+  {
+    "index_rate": 0.3,
+    "seconds": 14.98,
+    "sample_rate": 40000,
+    "finite": true,
+    "peak": 0.841796875
+  }
+]

@@ -1,0 +1,10 @@
+*
+!.gitignore
+!README.md
+!METHOD.md
+!prepare-training.py
+!audition-rvc.py
+!check-results.py
+!loss.csv
+!comparison.json
+!loss.png
